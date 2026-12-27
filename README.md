@@ -142,3 +142,7 @@ composer test
 ## License
 
 MIT
+
+## Author
+
+[Oleg Patsay](https://opatsay.com/) · [opatsay@gmail.com](mailto:opatsay@gmail.com)
