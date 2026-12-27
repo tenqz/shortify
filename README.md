@@ -9,6 +9,17 @@
 
 🚀 Lightweight PHP 8.3+ library for URL shortening that follows SOLID and DDD principles.
 
+## Try it in the terminal
+
+Run this example from the project root to shorten a URL and expand its code using the same in-memory repository.
+
+```bash
+composer dump-autoload --no-dev
+php examples/shorten.php https://example.com/guides/php
+```
+
+![Shortify generates a six-character code and expands it to the original URL](docs/assets/demo.gif)
+
 ## Requirements
 
 - PHP 8.3 or higher
